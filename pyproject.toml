@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geocodingapi"
+version = "0.1.0"
+description = "Official zero-dependency Python SDK for GeocodingAPI.dev — forward geocoding, reverse geocoding, address autocomplete, batch CSV geocoding, and OpenStreetMap POI search."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [
+  { name = "Abi Pal", email = "abipal@geocodingapi.dev" }
+]
+keywords = [
+  "geocoding",
+  "reverse-geocoding",
+  "autocomplete",
+  "openstreetmap",
+  "geojson",
+  "geospatial",
+  "places",
+  "csv-geocoding"
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: GIS",
+  "Typing :: Typed"
+]
+
+[project.urls]
+Homepage = "https://www.geocodingapi.dev"
+Documentation = "https://www.geocodingapi.dev/docs"
+Repository = "https://github.com/geocodingapidev/geocodingapi-python"
+Issues = "https://github.com/geocodingapidev/geocodingapi-python/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+geocodingapi = ["py.typed"]
